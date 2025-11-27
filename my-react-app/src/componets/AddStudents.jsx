@@ -37,7 +37,7 @@ catch(error){
       <h3 style={{textAlign:"center", color:"white",paddingTop:"15px"}}>Student Registration Form </h3>
       <form onSubmit={handleSubmit} >
         <label>Name :
-          <input type='text' placeholder='Enter your name' name="name" onChange={(e)=>setFormdata({...formData,name:e.target.value})}required/>
+          <input type='text' placeholder='Enter your full name' name="name" onChange={(e)=>setFormdata({...formData,name:e.target.value})}required/>
         </label>
         <label>Email :
           <input type='email' placeholder='Enter your Email' name='email' onChange={(e)=>setFormdata({...formData,email:e.target.value})} required/>
